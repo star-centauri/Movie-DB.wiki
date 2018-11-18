@@ -17,3 +17,14 @@
        idade, sexo, filmes, prêmios.
 
 </div>
+
+<div>
+<h2>Modelo Conceitual</h2>
+
+<img src = "https://i.imgur.com/wMdkjfu.png" align = "center"/>
+</div>
+
+<div>
+<h2>Modelo Lógico</h2>
+<img src = "https://i.imgur.com/bAuGz2J.png" align = "center"/>
+</div>
